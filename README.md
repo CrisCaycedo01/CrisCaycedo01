@@ -1,9 +1,7 @@
-
-
 <div align="center">
 
-  <img src="./Chris%20Caycedo_%20Full%20Stack%20Vision.png"
-       alt="Chris Caycedo | Full Stack Developer & Data Science Enthusiast"
+  <img src="./NOMBRE-DE-LA-NUEVA-IMAGEN.png"
+       alt="Chris Caycedo | Software Developer & Data Science Enthusiast"
        width="100%" />
 
 </div>
