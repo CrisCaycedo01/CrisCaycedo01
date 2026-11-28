@@ -49,16 +49,21 @@ I'm focused on building efficient, scalable, and maintainable software solutions
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/CrisCaycedo01/NestroChrisLandingPage">Chris Landing Page</a></h3>
-      <p>A Next.js landing page with SEO and accessibility improvements, including responsive navigation.</p>
-      <p><strong>Focus:</strong> Next.js · Frontend · Accessibility · SEO</p>
-      <a href="https://github.com/CrisCaycedo01/NestroChrisLandingPage">Explore repository</a>
+      <h3>🌐 Chris Landing Page</h3>
+      <p>A personal portfolio website designed to communicate my software development services, technical skills, and project experience.</p>
+      <p><strong>Focus:</strong> UX/UI Design · Responsive Design · Frontend Development</p>
+      <p><strong>Status:</strong> In development · Private repository</p>
     </td>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/CrisCaycedo01/HorizonBookStore">HorizonBookStore</a></h3>
-      <p>A digital bookstore concept for books and manga, focused on a simple, minimalist user experience.</p>
-      <p><strong>Focus:</strong> Web Development · Digital Bookstore · UX</p>
-      <a href="https://github.com/CrisCaycedo01/HorizonBookStore">Explore repository</a>
+      <h3>🍽️ La Amistad — Restaurant Management System</h3>
+      <p>An academic capstone project for restaurant operations, combining web application development, order-processing logic, and customer account functionality.</p>
+      <p><strong>Stack:</strong> Next.js · React · Node.js · Express.js · SQL</p>
+      <p><strong>Status:</strong> Academic project · Private repository</p>
     </td>
   </tr>
 </table>
+
+### Additional public projects
+
+- **[Chris Wine — Landing Page](https://github.com/CrisCaycedo01/NestroChrisLandingPage):** Next.js website with responsive navigation, SEO metadata, and accessibility improvements.
+- **[HorizonBookStore](https://github.com/CrisCaycedo01/HorizonBookStore):** Digital bookstore concept focused on a simple, minimalist user experience.
