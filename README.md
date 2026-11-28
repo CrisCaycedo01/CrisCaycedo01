@@ -1,11 +1,10 @@
 <div align="center">
 
-  <img src="./NOMBRE-DE-LA-NUEVA-IMAGEN.png"
+  <img src="./Chris%20Caycedo_%20Software%20Developer%20Workspace.png"
        alt="Chris Caycedo | Software Developer & Data Science Enthusiast"
        width="100%" />
 
 </div>
-
 
 
 
