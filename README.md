@@ -15,12 +15,21 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full Stack Software Developer based in Colombia, passionate about building modern web applications and exploring the world of Data Science.
+I'm a Software Developer based in Colombia with a strong academic foundation in Software Development and a passion for Software Engineering, Data Science, and Artificial Intelligence.
 
-- 🔭 **Currently working on:** Full-stack applications and personal projects.
-- 🌱 **Currently learning:** React, Node.js, Express, Python and SQL.
-- 🎯 **My goal:** Combine software engineering and data science to create useful, scalable solutions.
-- 🌍 **Languages:** Spanish, English, French and learning German.
+I'm focused on building efficient, scalable, and maintainable software solutions by combining programming, analytical thinking, and modern technologies.
+
+🔭 Currently working on: Software development projects, web applications, and database-driven solutions.
+
+💻 Technical interests: Software Architecture, Backend Development, Frontend Development, Data Science, and Artificial Intelligence.
+
+🎓 Education: Completed coursework in Software Development Technology and preparing to pursue a degree in Systems and Computer Engineering.
+
+📚 Continuous learning: Software Engineering, Python, SQL, Cloud Computing, and modern development technologies.
+
+🎯 My goal: Design and develop innovative software solutions that solve real-world problems.
+
+🌍 Languages: Spanish, English, French, and German (currently learning).
 
 
 ---
